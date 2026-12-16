@@ -1,0 +1,36 @@
+.checklist-card {
+  margin-top: 20px;
+  background-color: #111827;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.checklist-card h2 {
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+}
+
+.checklist-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 10px;
+}
+
+.check-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #0b1120;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #1e293b;
+  cursor: pointer;
+  font-size: 0.88rem;
+}
+
+.check-row input {
+  accent-color: #2563eb;
+  width: 16px;
+  height: 16px;
+}

@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: routeledger-portal-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: routeledger-portal
+  template:
+    metadata:
+      labels:
+        app: routeledger-portal
+    spec:
+      containers:
+      - name: routeledger-portal
+        image: <YOUR_DOCKERHUB_USERNAME>/routeledger-ops-portal:v1
+        ports:
+        - containerPort: 3000
