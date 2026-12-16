@@ -1,0 +1,5 @@
+cd ~/routeledger-ops-portal
+sudo docker build -t zubair0910/routeledger-ops-portal:v1 .
+sudo docker run -d --name routeledger-portal -p 3000:3000 zubair0910/routeledger-ops-portal:v1
+sudo docker login
+sudo docker push zubair0910/routeledger-ops-portal:v1
